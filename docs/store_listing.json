@@ -1,0 +1,69 @@
+{
+  "apps": [
+    {
+      "id": "com.harit.skyaqi",
+      "name": "Sky AQI – Weather & Air Quality",
+      "short_desc": "Live weather, AQI & UV with smart alerts and widgets.",
+      "full_desc_points": [
+        "Current weather, feels-like & humidity",
+        "Hourly & 7-day forecast, UV index",
+        "Air Quality Index with easy health labels",
+        "Rain/wind alerts & daily tips",
+        "Auto location + search by city",
+        "Home-screen widget & dark mode",
+        "Optional ad-free upgrade (v1.1)"
+      ],
+      "admob_app_id": "",
+      "admob_banner_id": "",
+      "permissions": ["INTERNET", "ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
+      "screenshots": ["home", "forecast", "uv", "alerts"],
+      "palette": ["#2563EB", "#60A5FA", "#0B132B"],
+      "glyphs": ["cloud", "leaf"]
+    },
+    {
+      "id": "com.harit.quickconvert",
+      "name": "Quick Convert – Currency",
+      "short_desc": "Fast currency & unit converter with offline rates.",
+      "full_desc_points": [
+        "Real-time FX for popular currencies",
+        "Offline fallback to last updated rates",
+        "Unit converter: length, weight, volume, temp, speed",
+        "Favorites & quick history",
+        "Tiny, fast, no account needed",
+        "Optional ad-free upgrade (v1.1)"
+      ],
+      "admob_app_id": "",
+      "admob_banner_id": "",
+      "permissions": ["INTERNET"],
+      "screenshots": ["fx", "units", "favorites"],
+      "palette": ["#16A34A", "#86EFAC", "#0F172A"],
+      "glyphs": ["arrowsLeftRight"]
+    },
+    {
+      "id": "com.harit.stepswater",
+      "name": "Steps & Water – Daily Tracker",
+      "short_desc": "Pedometer & water reminders to hit daily goals.",
+      "full_desc_points": [
+        "Accurate step counting (no GPS)",
+        "Calories & distance estimates",
+        "Set step goal; daily/weekly progress",
+        "Water reminders (90m / 120m / 180m)",
+        "Simple charts & streaks",
+        "Optional ad-free upgrade (v1.1)"
+      ],
+      "admob_app_id": "",
+      "admob_banner_id": "",
+      "permissions": ["INTERNET", "ACTIVITY_RECOGNITION", "POST_NOTIFICATIONS", "WAKE_LOCK"],
+      "screenshots": ["progress", "reminders", "weekly"],
+      "palette": ["#7C3AED", "#C4B5FD", "#0F172A"],
+      "glyphs": ["footprints", "drop"]
+    }
+  ],
+  "privacy_policy_url": "https://your-domain.example/privacy.html",
+  "locales": ["en", "hi"],
+  "default_step_goal": 10000,
+  "water_intervals_minutes": [90, 120, 180],
+  "currencies_initial": ["USD", "EUR", "INR", "AED"],
+  "signing": "Play App Signing",
+  "ads": { "remove_ads_button_now": true, "iap_v1_1": true }
+}
